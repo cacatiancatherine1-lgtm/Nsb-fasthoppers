@@ -1,0 +1,10 @@
+name: nsb-fasthopper
+version: 1.0
+main: com.nsb.fasthopper.FastHopperPlugin
+api-version: '26.3'
+description: Pinapabilis ang item transfer ng mga hoppers para sa Leaf 26.3.
+commands:
+  fasthopper:
+    description: I-reload ang config ng nsb-fasthopper.
+    permission: nsb.fasthopper.admin
+    
