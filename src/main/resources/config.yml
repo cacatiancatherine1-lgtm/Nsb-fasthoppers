@@ -1,0 +1,2 @@
+# Bilang ng items na ililipat ng hopper bawat transfer (1 hanggang 64)
+items-per-transfer: 32
